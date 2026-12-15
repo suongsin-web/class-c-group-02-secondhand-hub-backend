@@ -60,7 +60,7 @@ Technologies we will use:
 | Database | MySQL (with `.sql` export and sample data; or MongoDB `.json` export if switched) |
 | API testing | Postman (exported to `docs/api-collection.json`) |
 | Teamwork | GitHub repositories and GitHub Projects board |
-| Hosting (DevOps bonus, if time allows) | Cloud server / hosting with domain, subdomain, and 3 instances |
+| Hosting (DevOps bonus, if time allows) | Ubuntu server / hosting with domain, subdomain, and 3 instances |
 
 Options we compared:
 
