@@ -12,6 +12,15 @@ app.use(
 );
 app.use(express.json());
 
+// Base route
+app.get('/', (req, res) => {
+  res.status(200).json({
+    message: 'SecondHand Hub API',
+    health: '/api/health',
+  });
+});
+
+// Health route
 app.get('/api/health', (req, res) => {
   res.status(200).json({
     status: 'ok',
