@@ -1,0 +1,32 @@
+{
+  "name": "class-c-group-02-secondhand-hub-backend",
+  "version": "1.0.0",
+  "description": "SecondHand Hub (Topic C2) - Class C Group 02 Back-end",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/suongsin-web/class-c-group-02-secondhand-hub-backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/suongsin-web/class-c-group-02-secondhand-hub-backend/issues"
+  },
+  "homepage": "https://github.com/suongsin-web/class-c-group-02-secondhand-hub-backend#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.27.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
