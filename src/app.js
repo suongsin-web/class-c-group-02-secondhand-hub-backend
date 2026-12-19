@@ -1,6 +1,7 @@
 const express = require('express');
 const cors = require('cors');
 const { pool } = require('./config/db');
+const itemsRoutes = require('./routes/items.routes');
 
 const app = express();
 
@@ -38,9 +39,8 @@ app.get('/api/health', async (req, res) => {
   }
 });
 
-// Mount items routes here once src/routes/items.routes.js is added in #19:
-// const itemsRoutes = require('./routes/items.routes');
-// app.use('/api/items', itemsRoutes);
+// Items REST API routes
+app.use('/api/items', itemsRoutes);
 
 // 404 handler
 app.use((req, res) => {
